@@ -1,5 +1,26 @@
 # hls-react-player
 
+Reusable React video player for MP4, HLS and DASH with a Netflix-style control layer.
+
+**Live demo: [quiet-maamoul-ca11c6.netlify.app/#player](https://quiet-maamoul-ca11c6.netlify.app/#player)**
+
+[![Tour of hls-react-player](docs/screenshots/tour.gif)](https://quiet-maamoul-ca11c6.netlify.app/#player)
+
+| Desktop | Mobile |
+| --- | --- |
+| ![Desktop](docs/screenshots/desktop.png) | <img src="docs/screenshots/mobile.png" width="220" alt="Mobile"> |
+
+**Stack:** React · TypeScript · hls.js · dash.js · tsup
+
+## What it does
+
+- Picks the playback engine from the source type
+- Keyboard shortcuts, volume, seek, fullscreen
+- Resolution, audio and subtitle selection for HLS
+- Used by StreamFlix
+
+## Details
+
 Reusable React video player (MP4, HLS, DASH) with a StreamFlix-style control layer.
 
 **Package name on npm:** `hls-react-player` (publish from this directory with `npm publish` after `npm run build`). Until it is published, use an npm workspace or `npm link` instead of committing `.tgz` files.
